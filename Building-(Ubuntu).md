@@ -8,7 +8,7 @@ Please note you should `cd` to another appropriate place where your user has wri
 1. Execute the build script.
 
 ### Ubuntu
-Please be aware of issue #2 - we'd love your help with this.
+Please be aware of [issue #2 "Compile fails on Ubuntu & Linux in general"](/HalcyonGrid/whip-server/issues/2) - we'd love your help with this.
 ```
 ./build.sh
 ```
