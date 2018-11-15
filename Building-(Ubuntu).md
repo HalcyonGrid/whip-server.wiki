@@ -15,7 +15,7 @@ Please be aware of [issue #2 "Compile fails on Ubuntu & Linux in general"](/Halc
 
 ### Windows
 ```
-./build.cmd
+build.cmd
 ```
 
 ## Configure WHIP
